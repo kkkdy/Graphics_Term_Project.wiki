@@ -1,4 +1,4 @@
-### Project Title : Chemical Bond Visualization using Marker Cognition ( Can be modified! )
+### Project Title : Chemical Symbol Visualization using Marker Cognition ( Can be modified! )
 
 # Image that Marker will recognize
 
